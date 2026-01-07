@@ -1,6 +1,6 @@
 streamlit
 supabase
-google-generativeai
 pandas
-plotly
 requests
+google-generativeai
+plotly
